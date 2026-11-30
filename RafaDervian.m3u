@@ -94,7 +94,7 @@ https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Indosiar" tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/indosiar.png" group-title="Indonesia",Indosiar HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
-https://vidio123.mikrofast.web.id/vidio/205/index.mpd
+https://vidsemar.pages.dev/terraluna3/205.mpd
 
 #EXTINF:-1 tvg-id="RCTI" tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/rcti.png" group-title="Indonesia",RCTI
 #EXTVLCOPT:http-user-agent=android-R+
@@ -104,7 +104,7 @@ https://rplus.inisemar.my.id/rcti.m3u8
 #EXTINF:-1 tvg-id="SCTV" tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/sctv.png" group-title="Indonesia",SCTV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
-https://vidio123.mikrofast.web.id/vidio/204/index.mpd
+https://vidsemar.pages.dev/terraluna3/204.mpd
 
 #EXTINF:-1 tvg-id="MNCTV" tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/mnctv.png" group-title="Indonesia",MNC TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -179,7 +179,7 @@ https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8
 #EXTINF:-1 tvg-id="SINPO" tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/sinpo.png" group-title="Indonesia" ,SIN PO TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
-https://vidio123.mikrofast.web.id/vidio/19046/index.mpd
+https://vidsemar.pages.dev/terraluna3/19046.mpd
 
 #EXTINF:-1 tvg-id="IDX" tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/idx.png" group-title="Indonesia",IDX Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -1635,39 +1635,24 @@ https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd
 https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/hbo.png" group-title="HITS MOVIES",HBO
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
-https://cdnjktbpid37.cubmu.com/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SEJPLW15/manifest.mpd
-#https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/hbo.m3u8
+#https://cdnbal1.indihometv.com/atm/DASH/hbo/manifest.mpd
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/hbo.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/HBOHits.png" group-title="HITS MOVIES",HBO Hits
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
-https://cdnjktbpid37.cubmu.com/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SEJPIEhpdHM/manifest.mpd
-#https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/hbohits.m3u8
+#https://cdnbal1.indihometv.com/atm/DASH/hbohits/manifest.mpd
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/hbohits.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/HBOFamily.png" group-title="HITS MOVIES",HBO Family
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
-https://cdnjktbpid37.cubmu.com/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SEJPLUZhbWlseS1teQ/manifest.mpd
-#https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/hbofamily.m3u8
+#https://cdnbal1.indihometv.com/atm/DASH/hbofamily/manifest.mpd
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/hbofamily.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/HBOSignature.png" group-title="HITS MOVIES",HBO Signature
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
-https://cdnjktbpid37.cubmu.com/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/SEJPLVNpZ25hdHVyZS1teQ/manifest.mpd
-#https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/hbosig.m3u8
+#https://cdnbal1.indihometv.com/atm/DASH/hbosignature/manifest.mpd
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/hbosig.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Cinemax.png" group-title="HITS MOVIES",Cinemax
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
-https://cdnjktbpid37.cubmu.com/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q2luZW1heA/manifest.mpd
-#https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/cinemax.m3u8
+#https://cdnbal1.indihometv.com/atm/DASH/cinemax/manifest.mpd
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/cinemax.m3u8
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1784,6 +1769,21 @@ https://run-ruthr.otteravision.com/run/ruthr/ruthr_720.m3u8
 #========== KIDS ==================================================================================================>
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/upinipin.png" group-title="Kids",Upin & Ipin
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/yaya.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/mentaritv.png" group-title="Kids",Mentari TV
+#EXTVLCOPT:http-user-agent=VidioPlayer/7.27.12
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+https://vidsemar.pages.dev/terraluna3/8237.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/nick.png" group-title="Kids",Nickelodeon (v+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/nikleodeon/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/nickjr.png" group-title="Kids",Nick Jr.(v+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/nickjr/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/animax.png" group-title="Kids",Animax (v+)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
@@ -1804,26 +1804,11 @@ https://dsgtq5sngxkde.cloudfront.net/kidstv/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/moonbug/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/nickjr.png" group-title="Kids",Nick Jr.(v+)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/nickjr/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/nick.png" group-title="Kids",Nickelodeon (v+)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/zoomoo.png" group-title="Kids",Zoo Moo (v+)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/zoomoo/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/upinipin.png" group-title="Kids",Upin & Ipin
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/yaya.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/mentaritv.png" group-title="Kids",Mentari TV
-#EXTVLCOPT:http-user-agent=VidioPlayer/7.27.12
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://vidsemar.pages.dev/terraluna3/8237.mpd
 #EXTINF:-1 tvg-id="VTV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/vtv.png" group-title="Kids",VTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 https://flv.intechmedia.net/live/ch107.m3u8
@@ -2505,6 +2490,7 @@ https://tbs5.mov3.co/hls/tbs.m3u8
 
 #============INDIA TV=================#
 
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/zbioskop.png" group-title="INDIA TV",Zee Bioskop
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
@@ -2527,6 +2513,30 @@ https://d2dsoyvkr33m05.cloudfront.net/index_1.m3u8
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/dantv.m3u8
 #EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/danpic.png" group-title="INDIA TV",&PICTURES HD
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/danpic.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ZeeAnmol.png" group-title="INDIA TV",Zee Anmol TV
+http://103.175.73.12:8080/live/256/256_0.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/AnmolCinema.png" group-title="INDIA TV",Anmol Cinema (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://103.175.73.12:8080/live/271/271_0.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/AnmolCinema2.png" group-title="INDIA TV",Anmol Cinema 2 (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://103.175.73.12:8080/live/257/257_0.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/SonyMax.png" group-title="INDIA TV",Sony Max (720p)
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/MBCBollywood.png" group-title="INDIA TV",MBC Bollywood (1080p) [Geo-blocked]
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/TheMovieClub.png" group-title="INDIA TV",The Movie Club 
+https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/TheMovieClub.png" group-title="INDIA TV",The Movie Club +2
+https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/StarBharat.png" group-title="INDIA TV",Star Bharat (576p)
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/StarPlus.png" group-title="INDIA TV",StarPlus (576p)
+https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/B4UMovies.png" group-title="INDIA TV",B4U Movies (1080p)
+https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/B4UKadak.png" group-title="INDIA TV",B4U Kadak (1080p)
+https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8
 #EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/eurosport.png" group-title="INDIA TV",Euro Sports
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/eurosports.m3u8
 #EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/willsport.png" group-title="INDIA TV",Willow Cricket 
@@ -2548,6 +2558,32 @@ https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/starsports.m3u
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/starsport2.m3u8
 #EXTINF:-1 tvg-id="&Pictures HD" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/sonykids.png" group-title="INDIA TV",Sony YAY HD
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/sonykids.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EpicBharat.png" group-title="INDIA TV",Epic Bharat (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+https://fta.ektv.in/live/471/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EpicBharat.png" group-title="INDIA TV",Epic Bharat Digital (1080p)
+https://dt4psgz92awc5.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/naazara_tv/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EPIKcrime.png" group-title="INDIA TV",Epic Crimes (1080p)
+https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EPICkids.png" group-title="INDIA TV",Epic Kids Digital (1080p)
+https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EPIKmusic.png" group-title="INDIA TV",Epic Music (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+https://fta.ektv.in/live/469/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EPIKmusic.png" group-title="INDIA TV",Epic Music Digital (1080p)
+https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/EPICTV.png" group-title="INDIA TV",Epic TV Digital (1080p)
+https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooTV.png" group-title="INDIA TV",Shemaroo TV
+https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooJosh.png" group-title="INDIA TV",Shemaroo Josh (720p)
+https://cdn.pishow.tv/ott/live/337/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooMarathi.png" group-title="INDIA TV",Shemaroo Marathi Bana (720p)
+https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooUmang.png" group-title="INDIA TV",Shemaroo Umang (720p)
+https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooFilm.png" group-title="INDIA TV",Shemaroo Film music (720p)
+https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8
 #EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/bigtv.png",Big TV HD
 https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/chunks.m3u8
 #EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/asianet.png",Asianet Movies HD
@@ -2559,15 +2595,11 @@ https://ddash74r36xqp.cloudfront.net/master.m3u8
 #EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/24news.png",24 News HD
 https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8
 #EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/anandtv.png",Anand TV HD
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/anandtv.m3u8
+https://live.legitpro.co.in/anandtv/index.m3u8
 #EXTINF:-1 group-title="INDIA TV" tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Deshi.png",Deshi TV (720p)
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Ananda.png" group-title="INDIA TV",Ananda TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Boishakhi.png" group-title="INDIA TV",Boishakhi TV
-https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/RTVIN.png" group-title="INDIA TV",RTV (720p)
-http://tvsen5.aynascope.net/RtvHD/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Nexus.png" group-title="INDIA TV",Nexus TV (576p)
 https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Ekushey.png" group-title="INDIA TV",Ekushey ETV TV HD
@@ -2580,8 +2612,6 @@ https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
 https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Bijoy.png" group-title="INDIA TV",Bijoy TV
 https://stream.ottplus.live/live/bijoy_tv_abr/live/bijoy_tv_720/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Ekushey.png" group-title="INDIA TV",Ekushey ETV (720p)
-https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/bigtv.png" group-title="INDIA TV",Ekhon TV
 https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/N-TV.png" group-title="INDIA TV",N TV HD
@@ -2594,8 +2624,6 @@ http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
 https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/SA-TV.png" group-title="INDIA TV",SA TV
 https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Shemaroob.png" group-title="INDIA TV",Shemaroo Bollywood
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Actionb.png" group-title="INDIA TV",Action Bollywood Movies
 https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Mohona.png" group-title="INDIA TV",Mohona TV
@@ -2608,120 +2636,6 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/in
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/9Bharat.png" group-title="INDIA TV",Tv 9 Bharat 
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/pub-iotv9hinjzgtpe/live_360p/chunks.m3u8
-
-#EXTINF:0 group-title="INDIA TV" tvg-id="2892" tvg-logo="http://epg.one/img/2892.png" tvg-rec="3",Star Sports 1 IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/2508/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="2891" tvg-logo="http://epg.one/img/2891.png" tvg-rec="3",Star Sports 2 IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/2507/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3385" tvg-logo="http://epg.one/img/3385.png" tvg-rec="0",Aaj Tak IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6567/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3387" tvg-logo="http://epg.one/img/3387.png" tvg-rec="0",B4U Movies IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6569/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3389" tvg-logo="http://epg.one/img/3389.png" tvg-rec="0",Sony SAB IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6571/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="88031" tvg-logo="http://epg.one/img/88031.png" tvg-rec="0",Swamiji TV IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6574/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3394" tvg-logo="http://epg.one/img/3394.png" tvg-rec="0",Zee TV HD IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6576/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3398" tvg-logo="http://epg.one/img/3398.png" tvg-rec="0",Times Now IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6580/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3399" tvg-logo="http://epg.one/img/3399.png" tvg-rec="0",Aastha TV IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6581/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3400" tvg-logo="http://epg.one/img/3400.png" tvg-rec="0",MTV India IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6582/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3401" tvg-logo="http://epg.one/img/3401.png" tvg-rec="0",Food Food IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6583/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3407" tvg-logo="http://epg.one/img/3407.png" tvg-rec="0",Zing IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6589/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3409" tvg-logo="http://epg.one/img/3409.png" tvg-rec="0",Zee News IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6591/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3410" tvg-logo="http://epg.one/img/3410.png" tvg-rec="0",Colors Cineplex IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6592/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3415" tvg-logo="http://epg.one/img/3415.png" tvg-rec="0",Zee Anmol IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6597/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3417" tvg-logo="http://epg.one/img/3417.png" tvg-rec="0",Zee Business IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6599/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3421" tvg-logo="http://epg.one/img/3421.png" tvg-rec="0",Sadhna Plus News IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6603/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3424" tvg-logo="http://epg.one/img/3424.png" tvg-rec="0",Sadhna TV IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6606/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3396" tvg-logo="http://epg.one/img/3396.png" tvg-rec="0",NDTV 24x7 IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6620/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3439" tvg-logo="http://epg.one/img/3439.png" tvg-rec="0",Shubhsandesh IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6623/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3441" tvg-logo="http://epg.one/img/3441.png" tvg-rec="0",Sony Max 2 IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6625/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3442" tvg-logo="http://epg.one/img/3442.png" tvg-rec="0",Sony Pal IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6626/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3449" tvg-logo="http://epg.one/img/3449.png" tvg-rec="0",Channel I IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6633/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3452" tvg-logo="http://epg.one/img/3452.png" tvg-rec="0",Zee Bangla IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6636/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3453" tvg-logo="http://epg.one/img/3453.png" tvg-rec="0",Zee Bangla Cinema IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6637/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3455" tvg-logo="http://epg.one/img/3455.png" tvg-rec="0",ZEE News 18 IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6639/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3457" tvg-logo="http://epg.one/img/3457.png" tvg-rec="0",Sony AATH IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6641/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3458" tvg-logo="http://epg.one/img/3458.png" tvg-rec="0",Zee Bihar Jharkhand IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6642/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3459" tvg-logo="http://epg.one/img/3459.png" tvg-rec="0",TV9 Gujarati IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6643/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="88032" tvg-logo="http://epg.one/img/88032.png" tvg-rec="0",News7 Tamil IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6648/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3466" tvg-logo="http://epg.one/img/3466.png" tvg-rec="0",Pitaara IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6650/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3484" tvg-logo="http://epg.one/img/3484.png" tvg-rec="0",PTC Punjabi IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6670/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3486" tvg-logo="http://epg.one/img/3486.png" tvg-rec="0",9X Tashan IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6672/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3487" tvg-logo="http://epg.one/img/3487.png" tvg-rec="0",PTC Chak De IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6673/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3499" tvg-logo="http://epg.one/img/3499.png" tvg-rec="0",Fateh TV IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6685/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3506" tvg-logo="http://epg.one/img/3506.png" tvg-rec="0",SUN TV IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6692/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3511" tvg-logo="http://epg.one/img/3511.png" tvg-rec="0",Jaya Max IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6698/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3515" tvg-logo="http://epg.one/img/3515.png" tvg-rec="0",Raj Musix IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6702/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3523" tvg-logo="http://epg.one/img/3523.png" tvg-rec="0",Gemini Movies IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6710/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3527" tvg-logo="http://epg.one/img/3527.png" tvg-rec="0",SVBC IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6714/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3533" tvg-logo="http://epg.one/img/3533.png" tvg-rec="0",ARY News IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6720/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3534" tvg-logo="http://epg.one/img/3534.png" tvg-rec="0",Express News IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6721/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3535" tvg-logo="http://epg.one/img/3535.png" tvg-rec="0",GEO News IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6722/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3540" tvg-logo="http://epg.one/img/3540.png" tvg-rec="0",Express Entertainment IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6727/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3543" tvg-logo="http://epg.one/img/3543.png" tvg-rec="0",HUM TV IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6730/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="3544" tvg-logo="http://epg.one/img/3544.png" tvg-rec="0",HUM Sitaray IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6731/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="11815" tvg-logo="http://epg.one/img/11815.png" tvg-rec="0",Eurosport HD IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/32031/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="11900" tvg-logo="http://epg.one/img/11900.png" tvg-rec="0",Colors Tamil HD IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/32297/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="11901" tvg-logo="http://epg.one/img/11901.png" tvg-rec="0",Zee Talkie HD IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/32298/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="11902" tvg-logo="http://epg.one/img/11902.png" tvg-rec="0",&Pictures HD IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/32299/index.m3u8
-#EXTINF:0 group-title="INDIA TV" tvg-id="11903" tvg-logo="http://epg.one/img/11903.png" tvg-rec="0",Colors Infinity HD IN
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/32300/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ZeeAnmol.png" group-title="INDIA TV",Zee Anmol TV
-http://103.175.73.12:8080/live/256/256_0.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooJosh.png" group-title="INDIA TV",Shemaroo Josh (720p)
-https://airtelapp.shemaroo.com/shemarooChumbakTV/smil:shemarooChumbakTVadp.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooMarathi.png" group-title="INDIA TV",Shemaroo Marathi Bana (720p)
-https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooUmang.png" group-title="INDIA TV",Shemaroo Umang (720p)
-https://mumt04.tangotv.in/SHEMAROOUMANG/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/ShemarooFilm.png" group-title="INDIA TV",Shemaroo Film music (720p)
-https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/AngelTV.png" group-title="INDIA TV",Angel TV
 https://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/PTCMusic.png" group-title="INDIA TV",PTC Music (720p)
@@ -2730,8 +2644,8 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/in
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3e22a9c278db4e3eb779afd42e41b0a6/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/PTCPunjabi.png" group-title="INDIA TV",PTC Punjabi Gold (1080p)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/GreenTV.png" group-title="INDIA TV",Green TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/GreenGold.png" group-title="INDIA TV",Green Gold TV
+https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/AmarBangla.png" group-title="INDIA TV",Amar Bangla
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/10Bangla.png" group-title="INDIA TV",Enter 10 Bangla
@@ -2740,14 +2654,15 @@ https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3
 https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Goldmines.png" group-title="INDIA TV",Goldmines Bollywood 
 http://103.175.73.12:8080/live/52/52_0.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Goldmines.png" group-title="INDIA TV",Goldmines Bollywood (576p)
-https://mumt03.tangotv.in/GOLDMINESBOLLYWOOD/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/danTVHD.png" group-title="INDIA TV",&TV HD (1080p)
-https://aalayamagimai.in/tv/live/video.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Goldmines.png" group-title="INDIA TV",Goldmines 2 (576p)
+https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Goldmines.png" group-title="INDIA TV",Goldmines Action (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+https://fta.ektv.in/live/584/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/Goldmines.png" group-title="INDIA TV",Good News Today (1080p)
+https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/DDIndia.png" group-title="INDIA TV",DD India (1080p)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/zeeindia.png" group-title="INDIA TV",Zee India
-http://103.229.254.25:7001/play/a02t/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/SonyKAL.png" group-title="INDIA TV",Sony KAL Hindi (1080p)
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/NDTVIndia.png" group-title="INDIA TV",NDTV India (480p) [Not 24/7]
@@ -2760,6 +2675,101 @@ https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/maste
 https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/Logo/refs/heads/main/IndiaDaily.png" group-title="INDIA TV",India Daily Live (1080p)
 https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
+
+#EXTINF:0 group-title="INDIA TV" tvg-logo="http://epg.one/img/3385.png" tvg-rec="0",Aaj Tak IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6567/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3389" tvg-logo="http://epg.one/img/3389.png" tvg-rec="0",Sony SAB IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6571/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="88031" tvg-logo="http://epg.one/img/88031.png" tvg-rec="0",Swamiji TV IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6574/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3398" tvg-logo="http://epg.one/img/3398.png" tvg-rec="0",Times Now IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6580/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3399" tvg-logo="http://epg.one/img/3399.png" tvg-rec="0",Aastha TV IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6581/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3400" tvg-logo="http://epg.one/img/3400.png" tvg-rec="0",MTV India IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6582/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3401" tvg-logo="http://epg.one/img/3401.png" tvg-rec="0",Food Food IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6583/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3407" tvg-logo="http://epg.one/img/3407.png" tvg-rec="0",Zing IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6589/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3409" tvg-logo="http://epg.one/img/3409.png" tvg-rec="0",Zee News IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6591/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3410" tvg-logo="http://epg.one/img/3410.png" tvg-rec="0",Colors Cineplex IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6592/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3415" tvg-logo="http://epg.one/img/3415.png" tvg-rec="0",Zee Anmol IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6597/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3417" tvg-logo="http://epg.one/img/3417.png" tvg-rec="0",Zee Business IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6599/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3421" tvg-logo="http://epg.one/img/3421.png" tvg-rec="0",Sadhna Plus News IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6603/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3424" tvg-logo="http://epg.one/img/3424.png" tvg-rec="0",Sadhna TV IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6606/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3396" tvg-logo="http://epg.one/img/3396.png" tvg-rec="0",NDTV 24x7 IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6620/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3439" tvg-logo="http://epg.one/img/3439.png" tvg-rec="0",Shubhsandesh IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6623/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3441" tvg-logo="http://epg.one/img/3441.png" tvg-rec="0",Sony Max 2 IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6625/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3442" tvg-logo="http://epg.one/img/3442.png" tvg-rec="0",Sony Pal IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6626/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3449" tvg-logo="http://epg.one/img/3449.png" tvg-rec="0",Channel I IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6633/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3452" tvg-logo="http://epg.one/img/3452.png" tvg-rec="0",Zee Bangla IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6636/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3453" tvg-logo="http://epg.one/img/3453.png" tvg-rec="0",Zee Bangla Cinema IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6637/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3455" tvg-logo="http://epg.one/img/3455.png" tvg-rec="0",ZEE News 18 IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6639/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3457" tvg-logo="http://epg.one/img/3457.png" tvg-rec="0",Sony AATH IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6641/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3458" tvg-logo="http://epg.one/img/3458.png" tvg-rec="0",Zee Bihar Jharkhand IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6642/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3459" tvg-logo="http://epg.one/img/3459.png" tvg-rec="0",TV9 Gujarati IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6643/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="88032" tvg-logo="http://epg.one/img/88032.png" tvg-rec="0",News7 Tamil IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6648/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3466" tvg-logo="http://epg.one/img/3466.png" tvg-rec="0",Pitaara IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6650/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3484" tvg-logo="http://epg.one/img/3484.png" tvg-rec="0",PTC Punjabi IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6670/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3486" tvg-logo="http://epg.one/img/3486.png" tvg-rec="0",9X Tashan IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6672/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3487" tvg-logo="http://epg.one/img/3487.png" tvg-rec="0",PTC Chak De IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6673/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3499" tvg-logo="http://epg.one/img/3499.png" tvg-rec="0",Fateh TV IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6685/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3506" tvg-logo="http://epg.one/img/3506.png" tvg-rec="0",SUN TV IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6692/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3511" tvg-logo="http://epg.one/img/3511.png" tvg-rec="0",Jaya Max IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6698/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3515" tvg-logo="http://epg.one/img/3515.png" tvg-rec="0",Raj Musix IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6702/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3523" tvg-logo="http://epg.one/img/3523.png" tvg-rec="0",Gemini Movies IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6710/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3527" tvg-logo="http://epg.one/img/3527.png" tvg-rec="0",SVBC IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6714/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3533" tvg-logo="http://epg.one/img/3533.png" tvg-rec="0",ARY News IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6720/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3534" tvg-logo="http://epg.one/img/3534.png" tvg-rec="0",Express News IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6721/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3535" tvg-logo="http://epg.one/img/3535.png" tvg-rec="0",GEO News IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6722/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3540" tvg-logo="http://epg.one/img/3540.png" tvg-rec="0",Express Entertainment IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6727/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3543" tvg-logo="http://epg.one/img/3543.png" tvg-rec="0",HUM TV IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6730/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="3544" tvg-logo="http://epg.one/img/3544.png" tvg-rec="0",HUM Sitaray IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/6731/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="11815" tvg-logo="http://epg.one/img/11815.png" tvg-rec="0",Eurosport HD IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/32031/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="11900" tvg-logo="http://epg.one/img/11900.png" tvg-rec="0",Colors Tamil HD IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/32297/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="11901" tvg-logo="http://epg.one/img/11901.png" tvg-rec="0",Zee Talkie HD IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/32298/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="11902" tvg-logo="http://epg.one/img/11902.png" tvg-rec="0",&Pictures HD IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/32299/index.m3u8
+#EXTINF:0 group-title="INDIA TV" tvg-id="11903" tvg-logo="http://epg.one/img/11903.png" tvg-rec="0",Colors Infinity HD IN
+http://88b9da48.kazmazpaz.ru/iptv/KD6YT2WWZRCKHB/32300/index.m3u8
 
 
 #============   THAILAND.=============== #
@@ -3904,177 +3914,177 @@ http://88b9da48.kazmazpaz.ru/iptv/H9QPUTMHUAMY5Y/32068/index.m3u8
 http://88b9da48.kazmazpaz.ru/iptv/H9QPUTMHUAMY5Y/32073/index.m3u8
 
 #EXTINF:0 group-title="Canada" tvg-id="2347" tvg-logo="http://epg.one/img/2347.png" tvg-rec="0",A&E CA
-http://88b9da48.kazmazpaz.ru/iptv/YN2H92MFHBQ5HH/6419/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6419/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3566" tvg-logo="http://epg.one/img/3566.png" tvg-rec="0",CBC Gem (St. John's) CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6422/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6422/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3567" tvg-logo="http://epg.one/img/3567.png" tvg-rec="0",CTV 2 CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6423/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6423/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3568" tvg-logo="http://epg.one/img/3568.png" tvg-rec="0",NFL Network CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6424/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6424/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3569" tvg-logo="http://epg.one/img/3569.png" tvg-rec="0",ICI RDI HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6425/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6425/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3571" tvg-logo="http://epg.one/img/3571.png" tvg-rec="0",Global Toronto HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6427/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6427/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3572" tvg-logo="http://epg.one/img/3572.png" tvg-rec="0",OMNI.1 HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6428/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6428/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3573" tvg-logo="http://epg.one/img/3573.png" tvg-rec="0",City TV Toronto HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6429/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6429/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3574" tvg-logo="http://epg.one/img/3574.png" tvg-rec="0",Yes TV HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6431/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6431/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3575" tvg-logo="http://epg.one/img/3575.png" tvg-rec="0",CHCH HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6432/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6432/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3576" tvg-logo="http://epg.one/img/3576.png" tvg-rec="0",TFO HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6433/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6433/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3577" tvg-logo="http://epg.one/img/3577.png" tvg-rec="0",OMNI.2 HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6434/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6434/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3578" tvg-logo="http://epg.one/img/3578.png" tvg-rec="0",FX HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6435/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6435/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3567" tvg-logo="http://epg.one/img/3567.png" tvg-rec="0",CTV 2 HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6437/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6437/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3581" tvg-logo="http://epg.one/img/3581.png" tvg-rec="0",Sportsnet ONE HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6438/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6438/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3582" tvg-logo="http://epg.one/img/3582.png" tvg-rec="0",Sportsnet Ontario HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6439/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6439/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3584" tvg-logo="http://epg.one/img/3584.png" tvg-rec="0",YTV HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6441/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6441/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3585" tvg-logo="http://epg.one/img/3585.png" tvg-rec="0",CBC News Network HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6442/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6442/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3586" tvg-logo="http://epg.one/img/3586.png" tvg-rec="0",W Network HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6443/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6443/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3588" tvg-logo="http://epg.one/img/3588.png" tvg-rec="0",TSN 4 HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6445/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6445/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3666" tvg-logo="http://epg.one/img/3666.png" tvg-rec="0",TLC HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6446/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6446/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3590" tvg-logo="http://epg.one/img/3590.png" tvg-rec="0",OLN HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6447/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6447/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3591" tvg-logo="http://epg.one/img/3591.png" tvg-rec="0",CMT Canada CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6448/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6448/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3592" tvg-logo="http://epg.one/img/3592.png" tvg-rec="0",Showcase HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6449/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6449/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3593" tvg-logo="http://epg.one/img/3593.png" tvg-rec="0",CTV Drama HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6450/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6450/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3594" tvg-logo="http://epg.one/img/3594.png" tvg-rec="0",Slice HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6451/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6451/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3595" tvg-logo="http://epg.one/img/325.png" tvg-rec="0",Discovery Channel HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6452/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6452/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3596" tvg-logo="http://epg.one/img/3596.png" tvg-rec="0",History HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6453/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6453/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3597" tvg-logo="http://epg.one/img/3597.png" tvg-rec="0",CTV Comedy HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6454/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6454/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3598" tvg-logo="http://epg.one/img/3598.png" tvg-rec="0",Teletoon HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6455/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6455/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3600" tvg-logo="http://epg.one/img/3600.png" tvg-rec="0",Peachtree TV HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6457/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6457/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3601" tvg-logo="http://epg.one/img/3601.png" tvg-rec="0",TCM HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6458/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6458/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3602" tvg-logo="http://epg.one/img/3602.png" tvg-rec="0",CTV SCI-FI HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6459/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6459/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3605" tvg-logo="http://epg.one/img/3605.png" tvg-rec="0",Sportsnet 360 HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6462/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6462/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3607" tvg-logo="http://epg.one/img/3607.png" tvg-rec="0",Food Network HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6464/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6464/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3608" tvg-logo="http://epg.one/img/3608.png" tvg-rec="0",BNN Bloomberg HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6465/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6465/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3610" tvg-logo="http://epg.one/img/3610.png" tvg-rec="0",Vision TV CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6467/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6467/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3611" tvg-logo="http://epg.one/img/3611.png" tvg-rec="0",CTV News Channel HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6468/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6468/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3612" tvg-logo="http://epg.one/img/3612.png" tvg-rec="0",E! HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6469/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6469/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3613" tvg-logo="http://epg.one/img/3613.png" tvg-rec="0",FXX HDTV CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6470/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6470/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3614" tvg-logo="http://epg.one/img/3614.png" tvg-rec="0",Treehouse HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6471/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6471/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3618" tvg-logo="http://epg.one/img/3618.png" tvg-rec="0",OWN HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6475/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6475/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3619" tvg-logo="http://epg.one/img/3619.png" tvg-rec="0",Game TV CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6476/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6476/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3620" tvg-logo="http://epg.one/img/3620.png" tvg-rec="0",Sportsnet East HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6477/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6477/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3621" tvg-logo="http://epg.one/img/3621.png" tvg-rec="0",Sportsnet West HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6478/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6478/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3622" tvg-logo="http://epg.one/img/3622.png" tvg-rec="0",Sportsnet Pacific HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6479/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6479/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3624" tvg-logo="http://epg.one/img/3624.png" tvg-rec="0",Golf Channel HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6481/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6481/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3625" tvg-logo="http://epg.one/img/3625.png" tvg-rec="0",CNBC Canada CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6482/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6482/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3627" tvg-logo="http://epg.one/img/3627.png" tvg-rec="0",Lifetime HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6484/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6484/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3629" tvg-logo="http://epg.one/img/3629.png" tvg-rec="0",MovieTime HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6486/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6486/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="8457" tvg-logo="http://epg.one/img/8457.png" tvg-rec="0",Magnolia Network CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6488/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6488/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3633" tvg-logo="http://epg.one/img/3633.png" tvg-rec="0",Disney Channel HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6490/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6490/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3634" tvg-logo="http://epg.one/img/3634.png" tvg-rec="0",NBA TV Canada CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6491/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6491/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3635" tvg-logo="http://epg.one/img/3635.png" tvg-rec="0",TSN 2 HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6492/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6492/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3637" tvg-logo="http://epg.one/img/3637.png" tvg-rec="0",CPAC English CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6494/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6494/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3638" tvg-logo="http://epg.one/img/3638.png" tvg-rec="0",Makeful CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6495/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6495/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3639" tvg-logo="http://epg.one/img/3639.png" tvg-rec="0",CTV Toronto CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6496/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6496/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3640" tvg-logo="http://epg.one/img/3640.png" tvg-rec="0",CBC Toronto CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6497/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6497/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3641" tvg-logo="http://epg.one/img/3641.png" tvg-rec="0",CNN CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6499/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6499/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3642" tvg-logo="http://epg.one/img/3642.png" tvg-rec="0",HLN CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6500/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6500/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3643" tvg-logo="http://epg.one/img/3643.png" tvg-rec="0",CP 24 CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6501/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6501/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3644" tvg-logo="http://epg.one/img/3644.png" tvg-rec="0",Treehouse TV CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6502/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6502/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3645" tvg-logo="http://epg.one/img/3645.png" tvg-rec="0",Disney XD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6503/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6503/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3646" tvg-logo="http://epg.one/img/3646.png" tvg-rec="0",Nickelodeon CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6504/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6504/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3649" tvg-logo="http://epg.one/img/3649.png" tvg-rec="0",WKBW-TV (ABC) HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6507/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6507/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3648" tvg-logo="http://epg.one/img/3648.png" tvg-rec="0",Crime + Investigation CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6506/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6506/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3650" tvg-logo="http://epg.one/img/3650.png" tvg-rec="0",Cartoon Network CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6508/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6508/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3652" tvg-logo="http://epg.one/img/3652.png" tvg-rec="0",AMC CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6510/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6510/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3651" tvg-logo="http://epg.one/img/3651.png" tvg-rec="0",TCM CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6509/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6509/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3654" tvg-logo="http://epg.one/img/3654.png" tvg-rec="0",MLB Network HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6512/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6512/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3640" tvg-logo="http://epg.one/img/3640.png" tvg-rec="0",CBC Toronto HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6513/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6513/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3657" tvg-logo="http://epg.one/img/3657.png" tvg-rec="0",ICI Radio-Canada Télé CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6515/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6515/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="1031" tvg-logo="http://epg.one/img/1031.png" tvg-rec="0",FX
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6516/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6516/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="88030" tvg-logo="http://epg.one/img/88030.png" tvg-rec="0",TSN 5 HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6517/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6517/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3662" tvg-logo="http://epg.one/img/3662.png" tvg-rec="0",History CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6520/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6520/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3663" tvg-logo="http://epg.one/img/3663.png" tvg-rec="0",TSN 1 HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6521/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6521/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3664" tvg-logo="http://epg.one/img/3664.png" tvg-rec="0",TSN 3 HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6522/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6522/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3665" tvg-logo="http://epg.one/img/3665.png" tvg-rec="0",CPAC French CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6523/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6523/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3666" tvg-logo="http://epg.one/img/3666.png" tvg-rec="0",TLC CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6524/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6524/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3668" tvg-logo="http://epg.one/img/3668.png" tvg-rec="0",Showcase CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6526/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6526/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3674" tvg-logo="http://epg.one/img/3674.png" tvg-rec="0",Unis TV HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6532/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6532/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3679" tvg-logo="http://epg.one/img/3679.png" tvg-rec="0",FOX Buffalo HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6537/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6537/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3641" tvg-logo="http://epg.one/img/3641.png" tvg-rec="0",CNN HD CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/6538/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/6538/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="8344" tvg-logo="http://epg.one/img/8344.png",beIN Sports CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/32043/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/32043/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3641" tvg-logo="https://www.mppglobal.com/wp-content/uploads/2019/04/One-Soccer-1.png",One Soccer CA
-http://88b9da48.kazmazpaz.ru/iptv/SVAYUTY5LNAF4S/32044/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/32044/index.m3u8
 #EXTINF:0 group-title="Canada" tvg-id="3641" tvg-logo="http://epg.one/img/5089.png",BBC Earth CA
-http://88b9da48.kazmazpaz.ru/iptv/LNE7CK973BXBGD/32077/index.m3u8
+http://88b9da48.kazmazpaz.ru/iptv/AEL3K5VKBDQNHT/32077/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/BBCPersian.png" group-title="IRAN 🇮🇷",BBC Persian (720p)
 https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.mpd
